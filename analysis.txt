@@ -1,0 +1,40 @@
+
+
+
+Date: 2025-10-21
+
+Best hour to go outside: 
+Time: 09:00 AQI: 156 | Category: Unhealthy | Major pollutant: PM2.5
+
+Worst hour to go outside: 
+Time: 18:00 AQI: 172 | Category: Unhealthy | Major pollutant: O3
+
+
+
+Date: 2025-10-22
+
+Best hour to go outside: 
+Time: 05:00 AQI: 169 | Category: Unhealthy | Major pollutant: PM2.5
+
+Worst hour to go outside: 
+Time: 18:00 AQI: 182 | Category: Unhealthy | Major pollutant: O3
+
+
+
+Date: 2025-10-23
+
+Best hour to go outside: 
+Time: 11:00 AQI: 158 | Category: Unhealthy | Major pollutant: PM2.5
+
+Worst hour to go outside: 
+Time: 18:00 AQI: 175 | Category: Unhealthy | Major pollutant: O3
+
+
+
+Date: 2025-10-24
+
+Best hour to go outside: 
+Time: 05:00 AQI: 163 | Category: Unhealthy | Major pollutant: PM2.5
+
+Worst hour to go outside: 
+Time: 21:00 AQI: 168 | Category: Unhealthy | Major pollutant: PM2.5
